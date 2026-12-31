@@ -310,10 +310,13 @@ mRNA-GPT/
 If you use mRNA-GPT in your research, please cite:
 
 ```bibtex
-@article{mrnagpt2025,
-  title={mRNA-GPT: a foundation model for mRNA coding sequence design and generation},
+@article{bian2025large,
+  title={Large generative mRNA language foundation model for efficient coding sequence generation and design with mRNA-GPT},
   author={Bian, Bian and Zhang, Yiming and Li, Hongmin and Zhong, Jiuzhou and Saito, Yutaka},
-  year={2025}
+  journal={bioRxiv},
+  pages={2025--12},
+  year={2025},
+  publisher={Cold Spring Harbor Laboratory}
 }
 ```
 
