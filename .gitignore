@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Local data, checkpoints and run outputs
+/data/
+/runs/
+/external/
+
+# LMDB files (too large for git)
+*.lmdb
+*.lmdb.lengths.npy
+*.lmdb.lengths.npy.meta
+
+# Model checkpoints
+*.pt
+*.safetensors
+
+# Manuscript files
+*.docx
+*.pdf
